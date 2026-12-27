@@ -58,5 +58,6 @@ Customer rating totals vary across mobile models.
 Sales activity is distributed across multiple locations in India.
 The map shows sales activity in different regions. (edited)
 
-View image
-View image
+[power bi project.zip](https://github.com/user-attachments/files/36889927/power.bi.project.zip)
+
+
