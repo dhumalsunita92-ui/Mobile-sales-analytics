@@ -59,5 +59,7 @@ Sales activity is distributed across multiple locations in India.
 The map shows sales activity in different regions. (edited)
 
 [power bi project.zip](https://github.com/user-attachments/files/36889927/power.bi.project.zip)
+<img width="602" height="341" alt="Screenshot 2026-12-27 142425" src="https://github.com/user-attachments/assets/6ba0abe1-51de-4536-a7ab-ae2e2aae86ed" />
+<img width="605" height="369" alt="Screenshot 2026-12-27 142638" src="https://github.com/user-attachments/assets/d791bb2e-5ed6-4d45-b621-6099bed73459" />
 
 
